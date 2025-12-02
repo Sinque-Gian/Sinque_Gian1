@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gian Sinque - Resume</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+        <img src="image/094d8b7c-877e-413e-8506-8cb1bb75891d.jpg" alt="Profile Picture" class="profile-pic">
+
+        <h2 class="section-title">Contact</h2>
+        <p>📞 09706561626</p>
+        <p>📧 giansinque@gmail.com</p>
+        <p>🌐 www.gian.com</p>
+        <p>📍 Hermosa, Bataan</p>
+
+        <h2 class="section-title">Education</h2>
+        <p>Balisk Elementary School (2010–2016)</p>
+        <p>Balisk National High School (2016–2020)</p>
+        <p>Mother Margherita De Brincat Catholic School (2020–2022)</p>
+        <p>BSIT – Eastwoods College (2023–2026)</p>
+    </div>
+
+    <div class="right">
+        <div class="name">GIAN SINQUE</div>
+        <p class="desc">
+            Motivated and detail-oriented professional with over 5 years of experience in 
+            Information Technology and project management. Skilled in digital campaigns, 
+            team coordination, and data-driven strategy.
+        </p>
+
+        <h3>Experience and Certification</h3>
+        <ul>
+            <li>CISCO</li>
+            <li>RAITE</li>
+            <li>PSITE</li>
+            <li>Capstone Project “FSL System”</li>
+            <li>OJT “Almark TechSolution”</li>
+        </ul>
+
+        <h3>Skills</h3>
+        <ul>
+            <li>C++</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>GitHub</li>
+            <li>Vercel</li>
+        </ul>
+
+       
+        <button class="download-btn" onclick="downloadResume()">
+            📄 Download My Resume
+        </button>
+
+    </div>
+</div>
+
+<script>
+    function downloadResume() {
+        const link = document.createElement("a");
+        link.href = "resume.pdf";
+        link.download = "Gian_Sinque_Resume.pdf";
+        link.click();
+    }
+</script>
+
+</body>
+</html>
